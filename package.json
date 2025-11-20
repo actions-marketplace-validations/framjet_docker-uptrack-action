@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@eslint/compat": "^1.2.6",
-    "@github/local-action": "^2.6.2",
+    "@github/local-action": "^6.0.2",
     "@types/jexl": "^2.3.4",
     "@types/jsonpath": "^0.2.4",
     "@types/luxon": "^3.4.2",
