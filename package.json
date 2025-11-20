@@ -48,7 +48,7 @@
     "zod-error": "^1.5.0"
   },
   "devDependencies": {
-    "@eslint/compat": "^1.2.6",
+    "@eslint/compat": "^2.0.0",
     "@github/local-action": "^2.6.2",
     "@types/jexl": "^2.3.4",
     "@types/jsonpath": "^0.2.4",
